@@ -1555,15 +1555,15 @@
   },
   {
    "model": "Llama 3.1 8B",
-   "provider": "Cloudflare",
+   "provider": "Amazon Bedrock",
    "segment": "hyperscaler / big cloud",
-   "quantization": "fp8",
-   "input_price": 0.152,
-   "output_price": 0.287,
-   "price": 0.000439,
+   "quantization": "unknown",
+   "input_price": 0.22,
+   "output_price": 0.22,
+   "price": 0.00044,
    "cost": 0.00010777626038685217,
-   "gross_margin": 0.7544959900071705,
-   "breakeven_util": 0.14730240599569772
+   "gross_margin": 0.7550539536662451,
+   "breakeven_util": 0.14696762780025294
   },
   {
    "model": "Llama 3.1 8B",
@@ -1639,18 +1639,6 @@
   },
   {
    "model": "Llama 3.3 70B",
-   "provider": "SambaNova",
-   "segment": "custom chips",
-   "quantization": "unknown",
-   "input_price": 0.6,
-   "output_price": 1.2,
-   "price": 0.0018,
-   "cost": 0.000772885699196252,
-   "gross_margin": 0.5706190560020823,
-   "breakeven_util": 0.25762856639875065
-  },
-  {
-   "model": "Llama 3.3 70B",
    "provider": "CoreWeave",
    "segment": "hyperscaler / big cloud",
    "quantization": "fp16",
@@ -1663,7 +1651,7 @@
   },
   {
    "model": "Llama 3.3 70B",
-   "provider": "Google",
+   "provider": "Amazon Bedrock",
    "segment": "hyperscaler / big cloud",
    "quantization": "unknown",
    "input_price": 0.72,
@@ -1711,18 +1699,6 @@
   },
   {
    "model": "gpt-oss-120b",
-   "provider": "DekaLLM",
-   "segment": "long-tail independent host",
-   "quantization": "bf16",
-   "input_price": 0.03,
-   "output_price": 0.18,
-   "price": 0.18,
-   "cost": 0.2479516781820401,
-   "gross_margin": -0.377509323233556,
-   "breakeven_util": 0.8265055939401336
-  },
-  {
-   "model": "gpt-oss-120b",
    "provider": "AkashML",
    "segment": "long-tail independent host",
    "quantization": "fp4",
@@ -1732,18 +1708,6 @@
    "cost": 0.2479516781820401,
    "gross_margin": -0.32594480311251384,
    "breakeven_util": 0.7955668818675082
-  },
-  {
-   "model": "gpt-oss-120b",
-   "provider": "PrimeIntellect",
-   "segment": "long-tail independent host",
-   "quantization": "fp4",
-   "input_price": 0.035,
-   "output_price": 0.076,
-   "price": 0.076,
-   "cost": 0.2479516781820401,
-   "gross_margin": -2.2625220813426328,
-   "breakeven_util": 1.9575132488055795
   },
   {
    "model": "gpt-oss-120b",
@@ -1771,18 +1735,6 @@
   },
   {
    "model": "gpt-oss-120b",
-   "provider": "Sail Research",
-   "segment": "long-tail independent host",
-   "quantization": "fp4",
-   "input_price": 0.06,
-   "output_price": 0.4,
-   "price": 0.4,
-   "cost": 0.2479516781820401,
-   "gross_margin": 0.3801208045448998,
-   "breakeven_util": 0.37192751727306006
-  },
-  {
-   "model": "gpt-oss-120b",
    "provider": "DigitalOcean",
    "segment": "hyperscaler / big cloud",
    "quantization": "unknown",
@@ -1798,7 +1750,7 @@
    "provider": "Mancer 2",
    "segment": "long-tail independent host",
    "quantization": "fp8",
-   "input_price": 0.08,
+   "input_price": 0.085,
    "output_price": 0.375,
    "price": 0.375,
    "cost": 0.2479516781820401,
@@ -1852,6 +1804,18 @@
    "cost": 0.2479516781820401,
    "gross_margin": 0.7389982334925893,
    "breakeven_util": 0.15660105990444637
+  },
+  {
+   "model": "gpt-oss-120b",
+   "provider": "Fireworks",
+   "segment": "major independent host",
+   "quantization": "unknown",
+   "input_price": 0.15,
+   "output_price": 0.6,
+   "price": 0.6,
+   "cost": 0.2479516781820401,
+   "gross_margin": 0.5867472030299332,
+   "breakeven_util": 0.2479516781820401
   },
   {
    "model": "gpt-oss-120b",
@@ -1927,6 +1891,18 @@
   },
   {
    "model": "gpt-oss-120b",
+   "provider": "PrimeIntellect",
+   "segment": "long-tail independent host",
+   "quantization": "fp4",
+   "input_price": 0.337,
+   "output_price": 0.722,
+   "price": 0.722,
+   "cost": 0.2479516781820401,
+   "gross_margin": 0.6565766230165649,
+   "breakeven_util": 0.206054026190061
+  },
+  {
+   "model": "gpt-oss-120b",
    "provider": "Cerebras",
    "segment": "custom chips",
    "quantization": "fp16",
@@ -1943,10 +1919,10 @@
    "model": "Llama 3.1 8B",
    "segment": "hyperscaler / big cloud",
    "offers": 2,
-   "median_output_price": 0.2535,
+   "median_output_price": 0.22,
    "min_output_price": 0.22,
-   "max_output_price": 0.287,
-   "median_gross_margin": 0.7547749718367078,
+   "max_output_price": 0.22,
+   "median_gross_margin": 0.7550539536662451,
    "offers_below_cost": 0
   },
   {
@@ -1982,11 +1958,11 @@
   {
    "model": "Llama 3.3 70B",
    "segment": "custom chips",
-   "offers": 2,
-   "median_output_price": 0.995,
+   "offers": 1,
+   "median_output_price": 0.79,
    "min_output_price": 0.79,
-   "max_output_price": 1.2,
-   "median_gross_margin": 0.5052784775676165,
+   "max_output_price": 0.79,
+   "median_gross_margin": 0.43993789913315073,
    "offers_below_cost": 0
   },
   {
@@ -2032,22 +2008,22 @@
   {
    "model": "gpt-oss-120b",
    "segment": "major independent host",
-   "offers": 3,
-   "median_output_price": 0.5,
+   "offers": 4,
+   "median_output_price": 0.55,
    "min_output_price": 0.17,
    "max_output_price": 0.6,
-   "median_gross_margin": 0.5040966436359198,
+   "median_gross_margin": 0.5454219233329265,
    "offers_below_cost": 1
   },
   {
    "model": "gpt-oss-120b",
    "segment": "long-tail independent host",
-   "offers": 12,
-   "median_output_price": 0.3125,
-   "min_output_price": 0.076,
+   "offers": 10,
+   "median_output_price": 0.4875,
+   "min_output_price": 0.15,
    "max_output_price": 0.75,
-   "median_gross_margin": 0.17349440605986638,
-   "offers_below_cost": 5
+   "median_gross_margin": 0.46277136393891316,
+   "offers_below_cost": 3
   }
  ]
 }
