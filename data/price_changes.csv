@@ -32,3 +32,5 @@ date,model,provider,quantization,old_input,old_output,new_input,new_output,event
 2026-11-24,openai/gpt-oss-120b,PrimeIntellect,fp4,0.035,0.076,0.337,0.722,price change
 2026-11-24,openai/gpt-oss-120b,DekaLLM,bf16,0.03,0.18,,,offer removed
 2026-11-24,openai/gpt-oss-120b,Sail Research,fp4,0.06,0.4,,,offer removed
+2026-12-01,openai/gpt-oss-120b,PrimeIntellect,fp4,0.337,0.722,0.338,0.724,price change
+2026-12-01,openai/gpt-oss-120b,Fireworks,unknown,0.15,0.6,,,offer removed
