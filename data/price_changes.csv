@@ -38,3 +38,5 @@ date,model,provider,quantization,old_input,old_output,new_input,new_output,event
 2026-12-08,openai/gpt-oss-120b,Amazon Bedrock,unknown,0.15,0.6,0.18,0.7,price change
 2026-12-08,openai/gpt-oss-120b,Groq,unknown,0.15,0.6,0.33,0.71,price change
 2026-12-08,openai/gpt-oss-120b,Mancer 2,fp8,0.085,0.375,,,offer removed
+2026-12-15,openai/gpt-oss-120b,PrimeIntellect,fp4,0.103,0.22,0.105,0.225,price change
+2026-12-15,openai/gpt-oss-120b,Venice,int4,0.03,0.15,,,offer removed

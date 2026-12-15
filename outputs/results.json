@@ -1675,18 +1675,6 @@
   },
   {
    "model": "gpt-oss-120b",
-   "provider": "Venice",
-   "segment": "long-tail independent host",
-   "quantization": "int4",
-   "input_price": 0.03,
-   "output_price": 0.15,
-   "price": 0.15,
-   "cost": 0.2479516781820401,
-   "gross_margin": -0.6530111878802674,
-   "breakeven_util": 0.9918067127281603
-  },
-  {
-   "model": "gpt-oss-120b",
    "provider": "CoreWeave",
    "segment": "hyperscaler / big cloud",
    "quantization": "fp4",
@@ -1786,12 +1774,12 @@
    "provider": "PrimeIntellect",
    "segment": "long-tail independent host",
    "quantization": "fp4",
-   "input_price": 0.103,
-   "output_price": 0.22,
-   "price": 0.22,
+   "input_price": 0.105,
+   "output_price": 0.225,
+   "price": 0.225,
    "cost": 0.2479516781820401,
-   "gross_margin": -0.12705308264563664,
-   "breakeven_util": 0.676231849587382
+   "gross_margin": -0.1020074585868449,
+   "breakeven_util": 0.6612044751521068
   },
   {
    "model": "gpt-oss-120b",
@@ -2006,12 +1994,12 @@
   {
    "model": "gpt-oss-120b",
    "segment": "long-tail independent host",
-   "offers": 9,
-   "median_output_price": 0.25,
+   "offers": 8,
+   "median_output_price": 0.425,
    "min_output_price": 0.15,
    "max_output_price": 0.75,
-   "median_gross_margin": 0.008193287271839655,
-   "offers_below_cost": 4
+   "median_gross_margin": 0.29747024515088644,
+   "offers_below_cost": 3
   }
  ]
 }
